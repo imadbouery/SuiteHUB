@@ -1,0 +1,10 @@
+{
+    "format":  1,
+    "product":  "SuiteHUB",
+    "version":  "1.0.1",
+    "package_name":  "SuiteHUB-1.0.1.zip",
+    "package_sha256":  "ee1cf3c343690cd0bc159a469cb7b6fbdaa55ba0d3a1198ae44805c1676b307b",
+    "package_size":  36245637,
+    "created_at":  "2026-08-03T15:37:44Z",
+    "notes":  "Added secure online update checks and downloads from OneDrive.\nImproved the Front Sale Total Payment display.\nFull Pay now fills the currency field that has focus."
+}
